@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Search fictional Indian company records by current name, former name, or CIN.">
+    <title>Company Search | FileSure</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./js/app.mjs"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to company search</a>
+    <header class="masthead">
+      <div class="container masthead-inner">
+        <span class="brand"><span class="brand-mark" aria-hidden="true"></span>FileSure</span>
+        <span class="dataset-label">Fictional dataset</span>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <section class="search-hero" aria-labelledby="page-title">
+        <div class="container">
+          <h1 id="page-title">Company search</h1>
+          <p class="hero-description">Find Indian companies by their current name, former name, or Corporate Identification Number (CIN).</p>
+
+          <form id="search-form" role="search" aria-label="Company search">
+            <label for="company-query">Company name or CIN</label>
+            <div class="search-controls">
+              <div class="query-field">
+                <span class="search-icon" aria-hidden="true"></span>
+                <input id="company-query" name="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="Enter a company name or CIN">
+              </div>
+              <button class="button button-search" type="submit"><span>Search</span></button>
+            </div>
+            <p id="query-feedback" class="query-feedback" role="status" aria-atomic="true"></p>
+          </form>
+
+          <div class="examples" aria-label="Example searches">
+            <span>Try</span>
+            <button type="button" data-example="Manthan Logistics">Manthan Logistics</button>
+            <button type="button" data-example="Everline Foods Pvt Ltd">Everline Foods Pvt Ltd</button>
+            <button type="button" data-example="U63241UP2023PTC100000">U63241UP2023PTC100000</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="container workspace">
+        <fieldset id="filters" class="filters" disabled>
+          <legend>Filters</legend>
+          <div class="filter-controls">
+            <div class="filter-field">
+              <label for="state-filter">State</label>
+              <select id="state-filter" name="state"><option value="">All states</option></select>
+            </div>
+            <div class="filter-field">
+              <label for="status-filter">Status</label>
+              <select id="status-filter" name="status"><option value="">All statuses</option></select>
+            </div>
+            <button id="clear-filters" class="button button-text" type="button" hidden>Clear filters</button>
+          </div>
+        </fieldset>
+
+        <p id="search-announcement" class="visually-hidden" role="status" aria-atomic="true"></p>
+        <section id="search-output" aria-label="Company search results" aria-busy="true">
+          <div class="state-panel">
+            <h2>Loading company records</h2>
+            <p>The search will be ready when the company dataset loads.</p>
+          </div>
+        </section>
+        <noscript><p class="noscript">Enable JavaScript to search the company records.</p></noscript>
+      </div>
+    </main>
+
+    <template id="company-template">
+      <li class="company-row">
+        <article class="company-record">
+          <div class="company-identity">
+            <h3 tabindex="-1"></h3>
+          <div class="cin-line"><code class="company-cin"></code><button class="button button-text copy-cin" type="button" data-action="copy-cin">Copy CIN</button><span class="copy-feedback" aria-hidden="true"></span></div>
+            <p class="match-note" hidden></p>
+          </div>
+          <dl class="company-meta">
+            <div><dt>State</dt><dd class="company-state"></dd></div>
+            <div><dt>Incorporated</dt><dd><time class="company-date"></time></dd></div>
+            <div><dt>Status</dt><dd class="company-status"></dd></div>
+            <div><dt>Paid-up capital</dt><dd class="company-capital"></dd></div>
+          </dl>
+        </article>
+      </li>
+    </template>
+  </body>
+</html>
