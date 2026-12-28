@@ -1,0 +1,77 @@
+{
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+  "width": 390,
+  "passed": true,
+  "phases": [
+    {
+      "phase": "invalid-submission",
+      "events": [
+        {
+          "id": "query-feedback",
+          "text": "Enter a little more of the name. Use at least three letters or numbers, or enter the full CIN."
+        }
+      ],
+      "feedback": "Enter a little more of the name. Use at least three letters or numbers, or enter the full CIN.",
+      "resultAnnouncement": "",
+      "invalid": "true",
+      "details": "query-feedback"
+    },
+    {
+      "phase": "editing",
+      "events": [],
+      "feedback": ""
+    },
+    {
+      "phase": "corrected-query",
+      "events": [
+        {
+          "id": "search-announcement",
+          "text": "Search results. 1 match. For U63241UP2023PTC100000."
+        }
+      ],
+      "feedback": "",
+      "resultAnnouncement": "Search results. 1 match. For U63241UP2023PTC100000.",
+      "invalid": null,
+      "details": null
+    },
+    {
+      "phase": "invalid-after-results",
+      "events": [
+        {
+          "id": "query-feedback",
+          "text": "Enter a little more of the name. Use at least three letters or numbers, or enter the full CIN."
+        }
+      ],
+      "feedback": "Enter a little more of the name. Use at least three letters or numbers, or enter the full CIN.",
+      "resultAnnouncement": "",
+      "invalid": "true",
+      "details": "query-feedback"
+    },
+    {
+      "phase": "cin-suggestion",
+      "events": [
+        {
+          "id": "search-announcement",
+          "text": "No exact CIN match. Check the suggested CIN."
+        }
+      ],
+      "feedback": "",
+      "resultAnnouncement": "No exact CIN match. Check the suggested CIN.",
+      "invalid": null,
+      "details": null
+    },
+    {
+      "phase": "cin-confirmation",
+      "events": [
+        {
+          "id": "search-announcement",
+          "text": "Selected CIN record. 1 match. For U63241UP2023PTC100000."
+        }
+      ],
+      "feedback": "",
+      "resultAnnouncement": "Selected CIN record. 1 match. For U63241UP2023PTC100000.",
+      "invalid": null,
+      "details": null
+    }
+  ]
+}

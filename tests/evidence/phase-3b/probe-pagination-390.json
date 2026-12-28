@@ -1,0 +1,28 @@
+{
+  "mode": "pagination",
+  "width": 390,
+  "checks": [
+    "dataset loaded",
+    "no layout shift while typing",
+    "no premature error",
+    "single inline ARIA-live error event",
+    "error has no automatic description duplicate",
+    "editing clears error without shifting or announcing",
+    "former-name typo resolves",
+    "CIN requires explicit confirmation",
+    "CIN selection preserves query",
+    "name-specific recovery",
+    "CIN-specific recovery",
+    "first batch label",
+    "middle batch focus",
+    "final partial batch label",
+    "zero remaining and final batch focus",
+    "no horizontal overflow"
+  ],
+  "liveTrace": [
+    {
+      "id": "query-feedback",
+      "text": "Enter a little more of the name. Use at least three letters or numbers, or enter the full CIN."
+    }
+  ]
+}
