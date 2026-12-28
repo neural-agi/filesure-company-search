@@ -1,0 +1,49 @@
+{
+  "edition": "phase-1-frozen-v1",
+  "nameTypos": [
+    { "query": "Vasundhara Packaging Limited", "edit": "insertion", "acceptableCins": ["U86586MH2014PLC102740"] },
+    { "query": "Orchdale Trading (India) Private Limited", "edit": "deletion", "acceptableCins": ["U94768MH1999PTC106713"] },
+    { "query": "Quilon Agro India Private Limited", "edit": "deletion", "acceptableCins": ["U91543WB1991PTC100411", "U63545DL2023PTC158499"] },
+    { "query": "Vasundhra Stefls India Private Limited", "edit": "substitution", "acceptableCins": ["U37014TN1989PTC105069", "U91585RJ2016PTC180008"] },
+    { "query": "Chandkia Textiles Private Limited", "edit": "transposition", "acceptableCins": ["U63241UP2023PTC100000", "U64234WB1998PTC181515", "U48131KA2018PTC181652"] },
+    { "query": "Indrayni Textiles India Private Limited", "edit": "deletion", "acceptableCins": ["U88166TG2004PTC165212"] },
+    { "query": "Sahyadria Logistics India Private Limited", "edit": "deletion", "acceptableCins": ["U20696TG2013PTC100959"] },
+    { "query": "Kaveriay Trading Private Limited", "edit": "transposition", "acceptableCins": ["U34950MH2019PTC101370", "U50182KA1985PTC129592", "U36548UP1993PTC155348", "U66002MH2011PTC161650", "U80190KA2024PTC165760"] },
+    { "query": "Aaroahn Foods Pvt Ltd", "edit": "transposition", "acceptableCins": ["U26090DL2003PTC124112", "U30439MH2002PTC168500", "U86370TN2015PTC152471", "U96869UP1985PTC178638"] },
+    { "query": "Bluepeal Infra India Limited", "edit": "substitution", "acceptableCins": ["U26441RJ1988PLC100137"] },
+    { "query": "Devgirri Electricals Private Limited", "edit": "insertion", "acceptableCins": ["U66355MH2003PTC146991", "U24572WB2003PTC170966"] },
+    { "query": "Harbouryl Electricals Private Limited", "edit": "transposition", "acceptableCins": ["U16488TG1997PTC100685", "U78609RJ2019PTC145210", "U80635KL2019PTC169733"] },
+    { "query": "Everlne Foods Pvt Ltd", "edit": "deletion", "acceptableCins": ["U91543WB1991PTC100411"] },
+    { "query": "Rangolya Steels Private Limited", "edit": "deletion", "acceptableCins": ["U49853GJ1988PTC142196", "U36548UP1993PTC155348", "U15726GJ2024PTC157266"] },
+    { "query": "Lotusfeild Healthcare Pvt Ltd", "edit": "transposition", "acceptableCins": ["U95186RJ1992PTC115207", "U90022DL2017PTC126578", "U60065GJ2012PTC149868"] },
+    { "query": "Udayn Healthcare Limited", "edit": "deletion", "acceptableCins": ["U86586MH2014PLC102740", "U42279DL2015PLC104384", "U36867UP2001PLC136990"] },
+    { "query": "Parvatiyaa Logistics Pvt Ltd", "edit": "insertion", "acceptableCins": ["U33639UP1993PTC111097"] },
+    { "query": "Manthan Stees Pvt Ltd", "edit": "deletion", "acceptableCins": ["U42594TN2009PTC114933"] },
+    { "query": "Udayzn Chemicals Pvt Ltd", "edit": "substitution", "acceptableCins": ["U52469TN2007PTC116303", "U59778KL1992PTC131373"] },
+    { "query": "Devigri Software Pvt Ltd", "edit": "transposition", "acceptableCins": ["U42433UP1990PTC116029", "U58578KA1989PTC136031"] }
+  ],
+  "cinTypos": [
+    { "query": "U63241UP2023PTC1000007", "edit": "insertion", "acceptableCins": ["U63241UP2023PTC100000"] },
+    { "query": "U91543W1991PTC100411", "edit": "deletion", "acceptableCins": ["U91543WB1991PTC100411"] },
+    { "query": "X26441RJ1988PLC100137", "edit": "substitution", "acceptableCins": ["U26441RJ1988PLC100137"] },
+    { "query": "U16488TG1997PTC100658", "edit": "transposition", "acceptableCins": ["U16488TG1997PTC100685"] }
+  ],
+  "noResults": [
+    "Quartzbridge Aerospace Private Limited",
+    "Bluepeak Hospital",
+    "Kaveriya Trading Antarctica",
+    "Vasundhra Renewable Energy (India) Limited",
+    "U63241UP2023PTC100999",
+    "U91543XX1991PTC100411",
+    "999999999999999999999",
+    "India Technologies Samudra",
+    "Private Limited"
+  ],
+  "ambiguity": [
+    { "query": "Manthan Logistics Private Limited", "filters": { "state": "Telangana", "status": "Active" }, "orderedCins": ["U16488TG1997PTC100685", "U98736TG2000PTC157129"] },
+    { "query": "Harbourly Electricals Private Limited", "orderedCins": ["U78609RJ2019PTC145210", "U16488TG1997PTC100685", "U80635KL2019PTC169733"] },
+    { "query": "bluepeak infra (india) ltd.", "orderedCins": ["U26441RJ1988PLC100137"] },
+    { "query": "Indrayani Textiles India Private Limited", "orderedCins": ["U88166TG2004PTC165212"] },
+    { "query": "Lotusfield Healthcare Pvt Ltd", "orderedCins": ["U95186RJ1992PTC115207", "U60065GJ2012PTC149868", "U90022DL2017PTC126578"] }
+  ]
+}
