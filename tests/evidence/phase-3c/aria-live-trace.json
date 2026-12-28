@@ -1,0 +1,120 @@
+[
+  {
+    "width": 1440,
+    "events": [
+      {
+        "id": "query-feedback",
+        "text": "Enter a little more of the name. Use at least three letters or numbers, or enter the full CIN."
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "phase": "editing-invalid-input",
+    "events": [
+      {
+        "id": "query-feedback",
+        "text": "Enter a little more of the name. Use at least three letters or numbers, or enter the full CIN."
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "phase": "corrected-query",
+    "events": [
+      {
+        "id": "search-announcement",
+        "text": "Search results. 1 match. For U63241UP2023PTC100000."
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "phase": "invalid-after-results",
+    "events": [
+      {
+        "id": "query-feedback",
+        "text": "Enter a little more of the name. Use at least three letters or numbers, or enter the full CIN."
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "phase": "cin-suggestion",
+    "events": [
+      {
+        "id": "search-announcement",
+        "text": "No exact CIN match. Check the suggested CIN."
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "phase": "cin-confirmation",
+    "events": [
+      {
+        "id": "search-announcement",
+        "text": "Selected CIN record. 1 match. For U63241UP2023PTC100000."
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "events": [
+      {
+        "id": "query-feedback",
+        "text": "Enter a little more of the name. Use at least three letters or numbers, or enter the full CIN."
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "phase": "editing-invalid-input",
+    "events": [
+      {
+        "id": "query-feedback",
+        "text": "Enter a little more of the name. Use at least three letters or numbers, or enter the full CIN."
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "phase": "corrected-query",
+    "events": [
+      {
+        "id": "search-announcement",
+        "text": "Search results. 1 match. For U63241UP2023PTC100000."
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "phase": "invalid-after-results",
+    "events": [
+      {
+        "id": "query-feedback",
+        "text": "Enter a little more of the name. Use at least three letters or numbers, or enter the full CIN."
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "phase": "cin-suggestion",
+    "events": [
+      {
+        "id": "search-announcement",
+        "text": "No exact CIN match. Check the suggested CIN."
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "phase": "cin-confirmation",
+    "events": [
+      {
+        "id": "search-announcement",
+        "text": "Selected CIN record. 1 match. For U63241UP2023PTC100000."
+      }
+    ]
+  }
+]
