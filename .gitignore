@@ -1,0 +1,19 @@
+# Local environments and credentials
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Dependency and test caches
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+playwright-report/
+test-results/
+
+# OS files
+.DS_Store
+Thumbs.db
